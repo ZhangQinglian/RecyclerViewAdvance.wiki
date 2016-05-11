@@ -166,8 +166,10 @@ public class MainActivity extends AppCompatActivity {
 
 ```
 使用RecyclerView以下几个东西是必备的：
+
 1. RecyclerView.LayoutManager
 2. RecyclerView.Adapter
+
 其中LayoutManager负责布局，Adapter负责数据集。
 该demo运行结果如下：
 
