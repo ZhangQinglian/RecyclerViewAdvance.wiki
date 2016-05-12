@@ -1,3 +1,6 @@
-进击的RecyclerView之一：入门      -> tag v1.0
+## 文章内容与tag的对应关系
 
-进击的RecyclerView之二：来点小装饰 -> tag v1.1
+| 文章标题 | tag |
+| ------ | ------ |
+| 进击的RecyclerView之一：入门 | v1.0 |
+| 进击的RecyclerView之二：来点小装饰 | v1.1 |
