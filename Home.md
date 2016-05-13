@@ -2,5 +2,5 @@
 
 | 文章标题 | tag |
 | ------ | ------ |
-| 进击的RecyclerView之一：入门 | v1.0 |
-| 进击的RecyclerView之二：来点小装饰 | v1.1 |
+| 进击的RecyclerView入门一（简单上手） | v1.0 |
+| 进击的RecyclerView入门二（来点小装饰？）| v1.1 |
