@@ -1,3 +1,3 @@
 - [home](https://github.com/ZhangQinglian/RecyclerViewAdvance/wiki)
-  - [进击的RecyclerView之入门](https://github.com/ZhangQinglian/RecyclerViewAdvance/wiki/进击的RecyclerView之入门)
-  - [进击的RecyclerView之二：来点小装饰？](https://github.com/ZhangQinglian/RecyclerViewAdvance/wiki/进击的RecyclerView之二：来点小装饰？)
+  - [进击的RecyclerView入门一（简单上手）](https://github.com/ZhangQinglian/RecyclerViewAdvance/wiki/进击的RecyclerView入门一（简单上手）)
+  - [进击的RecyclerView入门二（来点小装饰？）](https://github.com/ZhangQinglian/RecyclerViewAdvance/wiki/进击的RecyclerView入门二（来点小装饰？）)
